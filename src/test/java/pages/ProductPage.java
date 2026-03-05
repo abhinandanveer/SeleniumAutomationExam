@@ -26,6 +26,11 @@ public class ProductPage {
 		driver.findElement(checkout).click();
 	}
 	public void enterDetails() {
+		try {
+			Thread.sleep(2000);
+		}catch(Exception e) {
+			
+		}
 		driver.findElement(firstName).sendKeys("John");
 		driver.findElement(lastName).sendKeys("Doe");
 		driver.findElement(postal).sendKeys("591304");
